@@ -57,6 +57,7 @@ If you would like to write your own Diodon plugin please refer to [the original 
 | [Pop Item](https://github.com/RedHatter/diodon-plugins)  | Pastes and then removes the active clipboard item. |
 | [Paste All](https://github.com/RedHatter/diodon-plugins) | Paste all recent items at once                     |
 | [Edit](https://github.com/RedHatter/diodon-plugins)      | Prompts to edit the active item.                   |
+| [Tasksheet](https://github.com/blackirron/diodon-tasksheet) | Keeps reusable notes in a separate, persistent tab beside clipboard history. |
 
 ## Store clipoard items in memory
 
